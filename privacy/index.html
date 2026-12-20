@@ -18,7 +18,7 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated December 19, 2026</p>
+  <p class="updated">Last updated December 20, 2026</p>
 
   <p>Ask It Log It is a calorie and nutrition tracker for iPhone. “We” and “us” mean its developer, shown as the
   seller on its App Store page. This policy explains what the app collects, where it goes, and the choices you
@@ -30,6 +30,10 @@
       <li>Your food log stays on your iPhone. There are no accounts, and we never see your log.</li>
       <li>Cloud lookups are optional. If you allow them, the meal you describe or photograph goes to Claude, an AI
         model made by Anthropic, running on Amazon Web Services, for an estimate. It isn’t kept.</li>
+      <li>If you scan a package’s barcode, the barcode number goes to Open Food Facts, a public food database, to
+        look the product up. Nothing about you goes with it.</li>
+      <li>Share my corrections is off unless you turn it on. With it on, the changes you make to an answer are sent
+        to us to make estimates better, with nothing that says who you are.</li>
       <li>No ads, no tracking, no analytics, and we don’t sell data.</li>
     </ul>
   </section>
@@ -103,8 +107,48 @@
       how many devices one subscription covers. These records are deleted about five weeks after the month
       ends.</li>
     <li>Our server’s technical logs note things like response times, which AI model answered, and errors. They never
-      include your meals, photos or identifiers, and are deleted after 30 days.</li>
+      include your meals, photos or identifiers, and are deleted after 30 days. The one exception is a correction
+      you chose to share, described next.</li>
   </ul>
+
+  <h2>Sharing your corrections, only if you turn it on</h2>
+  <p>The app’s Settings has a switch called Share my corrections. It is off unless you turn it on, and it works only
+  while cloud lookups are allowed. With it on, when you change an answer before saving it (a different amount, a
+  different number, an item taken off), the app sends us:</p>
+  <ul>
+    <li>The words you said or typed for that meal, as you said them.</li>
+    <li>The answer the app gave and what you saved instead: each food’s name, amount and calories, and whether the
+      number came from the food database, an estimate, or your own log.</li>
+  </ul>
+  <p>A photo is never part of it, nor a barcode scan, the rest of your log, or the time of day. The request carries
+  the same proof that it comes from the genuine app as a lookup does; our server checks it and then keeps the
+  correction without the app’s identifier. It also keeps a count of how many corrections each identifier shared
+  that day, for two days, so that no one can flood it.</p>
+  <p>Shared corrections are kept in our server’s log on Amazon Web Services for 30 days and then deleted. We read them
+  to find foods the app gets wrong, and keep only what we learn (for example, that a food’s serving size was off),
+  not the corrections themselves. Because nothing ties a correction to you, we can’t find yours afterwards to
+  delete it early. The words you said are the only part that could say anything about you, so leave the switch off
+  if you would rather not send them. Turning it off stops it at once.</p>
+
+  <h2>Barcode lookups</h2>
+  <p>When you scan the barcode on a package, or type its number, the app looks the product up in
+  <a href="https://openfoodfacts.org/">Open Food Facts</a>, a public food database run by a non-profit in France.
+  Here is what that involves:</p>
+  <ul>
+    <li>The camera reads the barcode on your iPhone. No picture is saved or sent anywhere.</li>
+    <li>The app sends Open Food Facts the barcode number, along with the app’s name, its version and our
+      support email address, which Open Food Facts asks every app to include. It doesn’t send your food
+      log, an identifier for you or your iPhone, or anything else about you.</li>
+    <li>The request goes straight from your iPhone to Open Food Facts, not through our server, so we never see what
+      you scan. As with any website, Open Food Facts can see the IP address the request came from. Its
+      <a href="https://world.openfoodfacts.org/privacy">privacy policy</a> covers what it does with that.</li>
+    <li>The product’s details are kept on your iPhone, so scanning the same package again sends nothing.</li>
+    <li>Nothing is sent until you scan or type a barcode. If you’d rather not use Open Food Facts, describe the food
+      or enter it yourself instead.</li>
+  </ul>
+  <p>Open Food Facts’ entries are added by volunteers and can be wrong or out of date, so check the numbers
+  against the package. The data is available under the
+  <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>.</p>
 
   <h2>Subscriptions and payments</h2>
   <p>Ask It Log It Pro is sold through the App Store, and Apple handles payment. We never receive your name, Apple
@@ -138,11 +182,12 @@
       remove all of it from your iPhone.</li>
     <li><strong>Turn off cloud lookups.</strong> In the app’s Settings, under Cloud lookups. Everything else keeps
       working on your iPhone.</li>
+    <li><strong>Stop sharing corrections.</strong> The same place. It is off unless you turned it on.</li>
     <li><strong>Records on our server.</strong> The counts and keys we keep aren’t linked to your identity, so we
       usually can’t tell which are yours, and they’re deleted on the schedule above. If you have a question or a
       request about them, or about your rights under laws such as the GDPR or California’s privacy laws, email us and
       we’ll help as far as we can.</li>
-    <li><strong>Legal basis.</strong> Where the law asks for one: cloud lookups rely on your consent, which you can
+    <li><strong>Legal basis.</strong> Where the law asks for one: cloud lookups and sharing corrections rely on your consent, which you can
       withdraw at any time in Settings. Lookup limits and the checks that the app is genuine rely on our legitimate
       interest in keeping the service available and affordable.</li>
   </ul>
@@ -153,7 +198,7 @@
 
   <h2>Where your data is processed</h2>
   <p>Our server and the AWS services it uses are in the United States. If you use cloud lookups from elsewhere, your
-  meal is processed there.</p>
+  meal is processed there. Barcode lookups are answered by Open Food Facts, which is based in France.</p>
 
   <h2>Security</h2>
   <p>Everything between the app and our server travels encrypted (HTTPS). App Attest and Apple’s signed purchase

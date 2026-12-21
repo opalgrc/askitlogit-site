@@ -27,9 +27,12 @@
   <section class="card">
     <h2>The short version</h2>
     <ul>
-      <li>Your food log stays on your iPhone. There are no accounts, and we never see your log.</li>
+      <li>Your food log stays on your iPhone. There are no accounts, and we never store or read your log.</li>
       <li>Cloud lookups are optional. If you allow them, the meal you describe or photograph goes to Claude, an AI
         model made by Anthropic, running on Amazon Web Services, for an estimate. It isn’t kept.</li>
+      <li>The coach is optional and part of Ask It Log It Pro. If you allow it, what you say to it goes to Claude
+        along with the things it needs to help: your age, sex, height, weight, goals and your last week’s totals,
+        including figures the app read from Apple Health. Each message is used for the reply and isn’t kept.</li>
       <li>If you scan a package’s barcode, the barcode number goes to Open Food Facts, a public food database, to
         look the product up. Nothing about you goes with it.</li>
       <li>Share my corrections is off unless you turn it on. With it on, the changes you make to an answer are sent
@@ -52,13 +55,13 @@
       and nutrients. None of this leaves your iPhone.</li>
     <li><strong>Workouts and your weight.</strong> The app works out the calories a workout burned on your iPhone,
       from a table of activities built into the app (the 2024 Adult Compendium of Physical Activities), how long
-      you did it, and your weight if you’ve entered one. Your weight is never sent anywhere, not even with a cloud
-      lookup.</li>
+      you did it, and your weight if you’ve entered one. Your weight is never sent with a cloud lookup. It leaves
+      your iPhone only if you choose to talk with the coach, described below.</li>
     <li><strong>Suggested goals.</strong> If you use Suggest goals for me, the app asks for the year you were
       born, your sex, your height and weight, how active your days are, and whether you want to lose, keep or
       gain weight. It works out the suggestions on your iPhone from published guidelines, without AI. What you
-      enter is stored in the app on your iPhone with the rest of your settings and is never sent anywhere, not
-      even with a cloud lookup.</li>
+      enter is stored in the app on your iPhone with the rest of your settings. It is never sent with a cloud
+      lookup, and leaves your iPhone only if you choose to talk with the coach, described below.</li>
     <li><strong>Apple Health, only if you turn it on.</strong> If you connect Apple Health, the app reads four
       things from it: your workouts, your weight, your step count and your sleep. iOS asks you first and lets you allow each
       one separately. The app only reads; it never adds to or changes anything in Apple Health. Workouts and your
@@ -66,8 +69,8 @@
       of your log. Steps and sleep from Apple Health are read when the app shows them, or works out a suggested
       goal from your last two weeks, and aren’t stored (a step count or a night’s sleep you type in yourself is).
       Nothing the app reads from Apple
-      Health is sent to our server or anyone else, not even with a cloud lookup, and none of it is used for
-      advertising. To stop, turn off “Read from Apple Health” in the app’s Settings, or open the Health app, tap
+      Health is sent with a cloud lookup, and none of it is ever used for advertising or sold. The one way it
+      leaves your iPhone is the coach, if you subscribe and allow it: see “The coach” below. To stop, turn off “Read from Apple Health” in the app’s Settings, or open the Health app, tap
       your picture, then Apps. Workouts already copied stay in your log until you delete them.</li>
     <li><strong>Widgets.</strong> The app keeps a copy of today’s totals on your iPhone so its widgets can show them.
       Water you add from a widget waits there until the app saves it to your log.</li>
@@ -116,6 +119,58 @@
       include your meals, photos or identifiers, and are deleted after 30 days. The one exception is a correction
       you chose to share, described next.</li>
   </ul>
+
+  <h2>The coach, only if you subscribe and allow it</h2>
+  <p>Ask It Log It Pro includes a coach: a conversation with Claude about your calorie, water, step, exercise and
+  sleep goals, and a weekly check-in on how they are going. The app asks your permission before the first
+  conversation, separately from cloud lookups, and you can take it back at any time in the app’s Settings, under
+  Coach options. Without that permission nothing described in this section happens.</p>
+
+  <h3>What’s sent while you talk with the coach</h3>
+  <ul>
+    <li>What you say or type to the coach, and the coach’s earlier replies in the same conversation. If you talk
+      instead of typing, your speech is turned into text on your iPhone first; no audio is sent.</li>
+    <li>What the app knows about you, as far as you have given it: your age, sex, height, weight, how active your
+      days are, whether you want to lose, keep or gain weight, and whether a clinician sets your targets.</li>
+    <li>Your goals, the goals the app works out for you, and your usual steps, sleep and weekly exercise.</li>
+    <li>Your last eight days as daily totals: calories and protein eaten, water, steps, sleep, exercise minutes and
+      calories burned in workouts. Where you have connected Apple Health, the steps, sleep, workouts and weight
+      among these came from it.</li>
+    <li>The names of foods you have logged lately (not amounts, times or the log itself).</li>
+    <li>A short note the coach wrote at the end of your last conversation, so the next one can pick up where you
+      left off. The note is stored on your iPhone, not on our server. You can read and clear it in Settings.</li>
+    <li>The same date, app identifier and subscription record as a cloud lookup.</li>
+  </ul>
+  <p>Your name, contact details, location, photos and the entries in your log are not sent.</p>
+
+  <h3>Where it goes and what’s kept</h3>
+  <p>The same place as a cloud lookup: our server on Amazon Web Services passes each message to Claude through
+  Amazon Bedrock and sends the reply back. The message is used for that reply and then discarded. Our server
+  doesn’t store it, our logs don’t record it, Amazon Bedrock doesn’t store it for the models we use, and neither
+  AWS nor Anthropic uses it to train AI models. Because nothing is stored, the app sends the conversation so far
+  with each new message, and a conversation is gone from your iPhone too when you leave it. Our server keeps only
+  counts: how many coach replies and spoken replies each app identifier had that day, and what they cost.</p>
+  <p>Information from Apple Health is sent only for this purpose, helping you manage your own health goals, and
+  only with your permission. It is never used for advertising or marketing and never sold.</p>
+
+  <h3>The natural voice, only if you turn it on</h3>
+  <p>The coach can read its replies aloud. Normally your iPhone’s own voice does this and nothing is sent
+  anywhere. If you turn on Natural voice in Coach options, the words of each coach reply are instead sent through
+  our server to Amazon Polly, an AWS speech service, which returns them as audio. A reply can mention things you
+  told the coach. Unlike the rest of what this policy describes, Amazon may keep the text Polly reads and use it
+  to improve its services, as the AWS Service Terms allow. What you say is never sent to Polly, and nothing that
+  identifies you goes with the text. Natural voice is off unless you turn it on, and turning it off stops it at
+  once.</p>
+
+  <h3>What the coach is not</h3>
+  <p>The coach is an AI model, not a doctor or dietitian. Every goal number it offers is worked out by the app on
+  your iPhone from published guidelines for healthy adults, and nothing is saved until you approve it. It is not
+  medical advice. If something you say suggests a clinician should set your targets, the app turns on “A clinician
+  sets my targets” for you, which you can change under Suggest goals for me.</p>
+
+  <h3>The weekly check-in</h3>
+  <p>If you turn on the weekly check-in, the reminder is a notification your iPhone schedules by itself. Our server
+  isn’t involved and doesn’t know when you check in.</p>
 
   <h2>Sharing your corrections, only if you turn it on</h2>
   <p>The app’s Settings has a switch called Share my corrections. It is off unless you turn it on, and it works only
@@ -189,11 +244,14 @@
     <li><strong>Turn off cloud lookups.</strong> In the app’s Settings, under Cloud lookups. Everything else keeps
       working on your iPhone.</li>
     <li><strong>Stop sharing corrections.</strong> The same place. It is off unless you turned it on.</li>
+    <li><strong>Turn off the coach, or its natural voice.</strong> In the app’s Settings, under Coach options. You
+      can also clear what the coach remembers there.</li>
     <li><strong>Records on our server.</strong> The counts and keys we keep aren’t linked to your identity, so we
       usually can’t tell which are yours, and they’re deleted on the schedule above. If you have a question or a
       request about them, or about your rights under laws such as the GDPR or California’s privacy laws, email us and
       we’ll help as far as we can.</li>
-    <li><strong>Legal basis.</strong> Where the law asks for one: cloud lookups and sharing corrections rely on your consent, which you can
+    <li><strong>Legal basis.</strong> Where the law asks for one: cloud lookups, the coach (including the health information it is sent), the
+      natural voice and sharing corrections rely on your consent, which you can
       withdraw at any time in Settings. Lookup limits and the checks that the app is genuine rely on our legitimate
       interest in keeping the service available and affordable.</li>
   </ul>
@@ -203,8 +261,8 @@
   collect personal information from them.</p>
 
   <h2>Where your data is processed</h2>
-  <p>Our server and the AWS services it uses are in the United States. If you use cloud lookups from elsewhere, your
-  meal is processed there. Barcode lookups are answered by Open Food Facts, which is based in France.</p>
+  <p>Our server and the AWS services it uses are in the United States. If you use cloud lookups or the coach from elsewhere, what
+  you send is processed there. Barcode lookups are answered by Open Food Facts, which is based in France.</p>
 
   <h2>Security</h2>
   <p>Everything between the app and our server travels encrypted (HTTPS). App Attest and Apple’s signed purchase
